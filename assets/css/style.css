@@ -169,7 +169,7 @@ ins{color:var(--navy);text-decoration-thickness:2px;text-underline-offset:.3em;b
 .fig .pic img{position:absolute;inset:clamp(28px,4vw,64px) clamp(28px,5vw,88px) 12px;width:calc(100% - 2*clamp(28px,5vw,88px));height:calc(100% - clamp(28px,4vw,64px) - 12px);object-fit:contain}
 .fig div:last-child{padding:clamp(18px,2vw,30px) clamp(28px,5vw,88px) clamp(32px,4vw,60px)}
 .fig p{max-width:52ch;margin-bottom:10px;color:#DCE5E9}
-.areas .more-all{margin-top:26px}
+.areas .more-all{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px clamp(28px,3vw,44px)}
 
 /* steps */
 .steps{position:relative}
@@ -224,7 +224,7 @@ ins{color:var(--navy);text-decoration-thickness:2px;text-underline-offset:.3em;b
 .foot-g{display:grid;grid-template-columns:minmax(200px,4fr) 4fr 3fr 3fr;gap:36px var(--gap)}
 .foot .logo{height:auto;width:136px}
 .foot h2{font:600 1rem/1.6 var(--text);color:#fff;margin-bottom:10px}
-.foot li a,.foot li span{display:inline-block;padding-block:5px;text-decoration:none}
+.foot li a,.foot li span{display:inline-block;vertical-align:top;padding-block:5px;text-decoration:none}
 .foot li a:hover{text-decoration:underline}
 .foot-b{margin-top:clamp(36px,4vw,60px);padding-top:26px;border-top:1px solid var(--veil);display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(32px,5vw,88px);font-size:.9rem;line-height:1.75;color:#AFC1C9}
 .foot-b .copy{grid-column:1/-1}
@@ -370,6 +370,13 @@ ins{color:var(--navy);text-decoration-thickness:2px;text-underline-offset:.3em;b
 .prose .note{margin-top:2.6em;padding-top:1.3em;border-top:1px solid var(--line);font-size:.98rem;line-height:1.85}
 .prose .facts{margin-bottom:2.4em;font-size:1rem}
 .print-logo,.print-foot{display:none}
+.say{margin:26px 0 0;padding:22px 26px 14px;border:1px solid var(--line)}
+.say figcaption{font-size:.95rem;color:var(--steel)}
+.say blockquote{margin:6px 0 0;padding:0}
+.say blockquote p{font:400 1.32rem/1.85 var(--head);color:var(--navy);margin:0}
+:root:lang(en) .say blockquote p{font-size:1.34rem;line-height:1.42}
+.say .cp{appearance:none;background:none;border:0;border-bottom:1px solid var(--pale);border-radius:0;padding:0;margin:12px 0 8px;min-height:0;font:600 1rem/1.6 var(--text);color:var(--navy);cursor:pointer}
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px 30px}
 .share{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}
 .share b{font-weight:600;color:var(--navy);margin-inline-end:10px}
 .share .btn{min-height:48px;padding:6px 22px}
