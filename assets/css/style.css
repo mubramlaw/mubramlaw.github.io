@@ -82,6 +82,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .bar{display:flex;align-items:center;gap:clamp(16px,2.6vw,44px);min-height:var(--bar)}
 .brand{display:block;margin-inline-end:auto;padding-block:8px}
 .brand img{height:46px;width:auto}
+:root:lang(ar) .brand img{height:60px}   /* the Arabic logo has marks above and a tail below: the shield is the same size in both languages */
 .nav ul{display:flex;gap:clamp(18px,2.3vw,38px)}
 .nav a{display:block;padding:10px 0;text-decoration:none;position:relative;white-space:nowrap}
 .nav a::after{content:"";position:absolute;inset-inline:0;bottom:6px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .22s}
@@ -467,6 +468,9 @@ ins{color:var(--navy);text-decoration-thickness:2px;text-underline-offset:.3em;b
 @media (max-width:1099px){
   :root{--bar:68px}
   .brand img{height:42px}
+  :root:lang(ar) .brand{padding-block:6px}
+  :root:lang(ar) .brand img{height:54px}
+  :root:lang(ar) .hero h1{line-height:1.5}   /* the tanween of the second line clears the tail of the first */
   .menu-btn{display:inline-flex}
   .nav{position:fixed;inset:var(--bar) 0 0;background:var(--navy);display:none;overflow-y:auto;padding:18px var(--pad) 40px}
   .nav.is-open{display:block}
@@ -605,6 +609,7 @@ ins{color:var(--navy);text-decoration-thickness:2px;text-underline-offset:.3em;b
   .art-h h1{font-size:21pt}
   .art-h .meta{flex-direction:row;flex-wrap:wrap;gap:2pt 16pt;min-height:0;padding:0;margin-top:8pt;font-size:9pt}
   .print-logo{display:block;margin-bottom:14pt;height:44px;width:auto}
+  :root:lang(ar) .print-logo{height:57px}
   h2,h3{break-after:avoid}
   li,p{orphans:3;widows:3}
   .cks{display:block;columns:2;column-gap:22pt}
