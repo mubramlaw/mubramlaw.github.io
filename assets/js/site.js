@@ -1,5 +1,5 @@
 /* Mubram - small enhancements only: the mobile menu and the contact form.
-   No cookies, no tracking. The contact form is sent to the office email through Web3Forms. */
+   No cookies, no tracking. The contact form is sent to the office email through Web3Forms, only after both consents. */
 (function () {
   'use strict';
 
@@ -52,13 +52,18 @@
     });
   });
 
+  /* A link from a practice area page carries its subject: contact.html?about=contracts */
+  var about = /[?&]about=([a-z-]+)/.exec(location.search);
+  var opt = about && form.querySelector('option[data-area="' + about[1] + '"]');
+  if (opt) opt.selected = true;
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (sending) return;
     var f = form.elements;
-    var name = f.name, email = f.email, phone = f.phone, matter = f.matter, consent = f.consent;
+    var name = f.name, email = f.email, phone = f.phone, matter = f.matter, consent = f.consent, transfer = f.transfer_consent;
     var invalid = [];
-    [name, email, phone, matter, consent].forEach(function (x) { setError(x, ''); });
+    [name, email, phone, matter, consent, transfer].forEach(function (x) { setError(x, ''); });
     showStatus(null);
 
     if (name.value.trim().length < 2) { setError(name, t.errName); invalid.push(name); }
@@ -71,6 +76,7 @@
     if (digits.length < 7 || digits.length > 15 || /[^\d\s+()\-.]/.test(pv)) { setError(phone, t.errPhone); invalid.push(phone); }
     if (!matter.value) { setError(matter, t.errMatter); invalid.push(matter); }
     if (!consent.checked) { setError(consent, t.errConsent); invalid.push(consent); }
+    if (!transfer.checked) { setError(transfer, t.errConsent); invalid.push(transfer); }
     if (invalid.length) { invalid[0].focus(); return; }
 
     var data = {};
