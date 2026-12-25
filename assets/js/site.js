@@ -1,6 +1,6 @@
 /* Mubram: the menu, the rope drawing, the lists that can be ticked, the glossary search and the contact form.
    No cookies, no tracking, and nothing is stored on the visitor's device. The contact form is sent to the office
-   email through Web3Forms, only after both consents. */
+   email through Web3Forms, only after the three consents. */
 /* The rope: two strands twisted into one, which is what "mubram" first meant. Drawn as engraved lines by one
    fragment shader. It is redrawn only when something changes: the opening, the scroll position or the size. */
 (function () {
@@ -81,6 +81,20 @@
     var mq = window.matchMedia('(min-width: 1100px)');
     var onWide = function () { if (mq.matches) setOpen(false); };
     if (mq.addEventListener) mq.addEventListener('change', onWide); else if (mq.addListener) mq.addListener(onWide);
+  }
+
+  /* Phones: the call and WhatsApp bar steps aside while the same buttons are on the screen */
+  var quick = document.querySelector('.quick');
+  if (quick) {
+    var shown = [], setQuick = function () { quick.classList.toggle('off', shown.length > 0); quick.classList.toggle('on', !shown.length); };
+    var same = all('main a.btn[href^="https://wa.me/962"]');
+    if (same.length && window.IntersectionObserver) {
+      var qio = new IntersectionObserver(function (es) {
+        es.forEach(function (x) { var i = shown.indexOf(x.target); if (x.isIntersecting && i < 0) shown.push(x.target); if (!x.isIntersecting && i > -1) shown.splice(i, 1); });
+        setQuick();
+      }, { threshold: .5 });
+      same.forEach(function (a) { qio.observe(a); });
+    } else setQuick();
   }
 
   /* The rope. Each drawing has a place where the two strands meet; it moves with the scroll. */
@@ -251,9 +265,9 @@
     e.preventDefault();
     if (sending) return;
     var f = form.elements;
-    var name = f.name, email = f.email, phone = f.phone, matter = f.matter, consent = f.consent, transfer = f.transfer_consent;
+    var name = f.name, email = f.email, phone = f.phone, matter = f.matter, consent = f.consent, record = f.record_consent, transfer = f.transfer_consent;
     var invalid = [];
-    [name, email, phone, matter, consent, transfer].forEach(function (x) { setError(x, ''); });
+    [name, email, phone, matter, consent, record, transfer].forEach(function (x) { setError(x, ''); });
     showStatus(null);
 
     if (name.value.trim().length < 2) { setError(name, t.errName); invalid.push(name); }
@@ -266,6 +280,7 @@
     if (digits.length < 7 || digits.length > 15 || /[^\d\s+()\-.]/.test(pv)) { setError(phone, t.errPhone); invalid.push(phone); }
     if (!matter.value) { setError(matter, t.errMatter); invalid.push(matter); }
     if (!consent.checked) { setError(consent, t.errConsent); invalid.push(consent); }
+    if (!record.checked) { setError(record, t.errConsent); invalid.push(record); }
     if (!transfer.checked) { setError(transfer, t.errConsent); invalid.push(transfer); }
     if (invalid.length) { invalid[0].focus(); return; }
 
