@@ -113,6 +113,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/media-defamation-law.html"/>
   </url>
   <url>
+    <loc>https://mubramlaw.com/ar/foreign-companies.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/foreign-companies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/foreign-companies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/foreign-companies.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/foreign-companies.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/foreign-companies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/foreign-companies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/foreign-companies.html"/>
+  </url>
+  <url>
     <loc>https://mubramlaw.com/ar/about.html</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/about.html"/>
@@ -153,6 +167,20 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/ending-a-contract.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/ending-a-contract.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/ending-a-contract.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/foreign-company-in-jordan.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/foreign-company-in-jordan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/foreign-company-in-jordan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/foreign-company-in-jordan.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/foreign-company-in-jordan.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/foreign-company-in-jordan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/foreign-company-in-jordan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/foreign-company-in-jordan.html"/>
   </url>
   <url>
     <loc>https://mubramlaw.com/ar/insights/forming-an-llc.html</loc>
