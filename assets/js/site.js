@@ -206,6 +206,28 @@
     q.addEventListener('input', filter); filter();
   }
 
+  /* Articles index: show one area. The choice is kept in the address, so it can be sent as a link */
+  var flt = document.querySelector('.flt');
+  if (flt) {
+    var cards = all('.arts--2>li'), tabs = all('button', flt), says = document.getElementById('flt-n');
+    var pick = function (a) {
+      var n = 0;
+      cards.forEach(function (li) { var ok = !a || li.getAttribute('data-area') === a; li.hidden = !ok; if (ok) n++; });
+      tabs.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-area') === a ? 'true' : 'false'); });
+      return n;
+    };
+    flt.hidden = false;
+    var asked = (/[?&]area=([a-z-]+)/.exec(location.search) || [])[1];
+    if (asked && tabs.some(function (b) { return b.getAttribute('data-area') === asked; })) pick(asked);
+    tabs.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var a = b.getAttribute('data-area'), go = function () { says.textContent = flt.getAttribute('data-t').replace('{n}', pick(a)); };
+        if (document.startViewTransition && !still) document.startViewTransition(go); else go();
+        history.replaceState(null, '', a ? '?area=' + a : location.pathname);
+      });
+    });
+  }
+
   /* Sharing an article: copy its address */
   all('.cp').forEach(function (b) {
     if (!navigator.clipboard) return;
