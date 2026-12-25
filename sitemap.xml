@@ -15,20 +15,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/"/>
   </url>
   <url>
-    <loc>https://mubramlaw.com/ar/about.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/about.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/about.html"/>
-  </url>
-  <url>
-    <loc>https://mubramlaw.com/en/about.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/about.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/about.html"/>
-  </url>
-  <url>
     <loc>https://mubramlaw.com/ar/practice-areas.html</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/practice-areas.html"/>
@@ -125,6 +111,160 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/media-defamation-law.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/media-defamation-law.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/media-defamation-law.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/about.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/about.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/about.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/about.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/ending-a-contract.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/ending-a-contract.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/ending-a-contract.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/ending-a-contract.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/ending-a-contract.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/ending-a-contract.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/ending-a-contract.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/ending-a-contract.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/court-notification.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/court-notification.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/court-notification.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/court-notification.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/court-notification.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/court-notification.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/court-notification.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/court-notification.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/commercial-agency-registration.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/commercial-agency-registration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/commercial-agency-registration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/commercial-agency-registration.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/commercial-agency-registration.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/commercial-agency-registration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/commercial-agency-registration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/commercial-agency-registration.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/agreed-compensation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/agreed-compensation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/agreed-compensation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/agreed-compensation.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/agreed-compensation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/agreed-compensation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/agreed-compensation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/agreed-compensation.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/online-defamation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/online-defamation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/online-defamation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/online-defamation.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/online-defamation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/online-defamation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/online-defamation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/online-defamation.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/selling-llc-shares.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/selling-llc-shares.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/selling-llc-shares.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/selling-llc-shares.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/selling-llc-shares.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/selling-llc-shares.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/selling-llc-shares.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/selling-llc-shares.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/probation-period.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/probation-period.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/probation-period.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/probation-period.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/probation-period.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/probation-period.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/probation-period.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/probation-period.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/before-signing.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/before-signing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/before-signing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/before-signing.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/before-signing.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/before-signing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/before-signing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/before-signing.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/contract-glossary.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/contract-glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/contract-glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/contract-glossary.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/contract-glossary.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/contract-glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/contract-glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/contract-glossary.html"/>
   </url>
   <url>
     <loc>https://mubramlaw.com/ar/contact.html</loc>
