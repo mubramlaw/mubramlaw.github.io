@@ -192,6 +192,15 @@
     q.addEventListener('input', filter); filter();
   }
 
+  /* Sharing an article: copy its address */
+  all('.cp').forEach(function (b) {
+    if (!navigator.clipboard) return;
+    var label = b.textContent; b.hidden = false; b.setAttribute('aria-live', 'polite');
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(b.getAttribute('data-url')).then(function () { b.textContent = b.getAttribute('data-ok'); setTimeout(function () { b.textContent = label; }, 2600); }, function () { return; });
+    });
+  });
+
   /* Contact form: validate, then send as JSON to Web3Forms.
      Without JavaScript the form posts to Web3Forms normally. */
   var form = document.getElementById('enquiry');
@@ -224,6 +233,19 @@
   var about = /[?&]about=([a-z-]+)/.exec(location.search);
   var opt = about && form.querySelector('option[data-area="' + about[1] + '"]');
   if (opt) opt.selected = true;
+
+  /* What helps us study the chosen subject, shown under the subject itself */
+  var prep = $('prep'), sets = $('prep-data');
+  if (prep && sets) {
+    sets = JSON.parse(sets.textContent);
+    var showPrep = function () {
+      var m = $('f-matter'), o = m.options[m.selectedIndex], d = o && sets[o.getAttribute('data-area')], ul = prep.querySelector('ul'), p = prep.querySelector('.prep-a'), a = p.querySelector('a');
+      prep.hidden = !d; ul.textContent = ''; if (!d) return;
+      d.need.forEach(function (x) { var li = document.createElement('li'); li.textContent = x; ul.appendChild(li); });
+      p.hidden = !d.art; if (d.art) { a.href = d.art[0]; a.textContent = d.art[1]; }
+    };
+    $('f-matter').addEventListener('change', showPrep); form.addEventListener('reset', function () { setTimeout(showPrep, 0); }); showPrep();
+  }
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
