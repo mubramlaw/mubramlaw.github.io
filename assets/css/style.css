@@ -461,7 +461,13 @@ ins{color:var(--navy);text-decoration-thickness:2px;text-underline-offset:.3em;b
   :root:lang(en) .ph-pic img{object-position:left center}
   .ph-pic--end img{object-position:right bottom}
   :root:lang(en) .ph-pic--end img{object-position:left bottom}
-  .art-h .ph-pic{display:none}
+  .reads .read--row:first-child{padding-top:24px}
+  .art-h{--pw:clamp(122px,25vw,240px)}
+  .art-h .ph-in{position:relative}
+  .art-h .ph-pic{position:absolute;inset-inline-end:var(--pad);bottom:clamp(30px,4.6vw,60px);width:var(--pw)}
+  .art-h .ph-pic img,:root:lang(en) .art-h .ph-pic img{max-height:none;height:clamp(124px,24vw,230px);object-position:left bottom}
+  :root:lang(en) .art-h .ph-pic img{object-position:right bottom}
+  .art-h .meta{flex-direction:column;gap:3px;min-height:clamp(118px,22vw,210px);justify-content:flex-end;padding-inline-end:calc(var(--pw) + 14px)}
 }
 
 @media (max-width:760px){
@@ -509,8 +515,12 @@ ins{color:var(--navy);text-decoration-thickness:2px;text-underline-offset:.3em;b
   .quick a{display:flex;align-items:center;justify-content:center;min-height:58px;color:#fff;font-weight:600;text-decoration:none}
   .quick a+a{border-inline-start:1px solid var(--veil)}
   .menu-open .quick{display:none}
+  .quick{transition:transform .28s ease,visibility .28s}
+  .quick.off{transform:translateY(101%);visibility:hidden}
 }
 
+/* the call bar waits until the page's own call and WhatsApp buttons have left the screen (site.js) */
+@media (max-width:760px) and (scripting:enabled){.quick:not(.on){transform:translateY(101%);visibility:hidden}}
 @media (min-width:1100px){.others--3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:761px) and (max-width:1099px){.steps .rope--h{height:150px}}
 
