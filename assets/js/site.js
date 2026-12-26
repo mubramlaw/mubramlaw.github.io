@@ -107,10 +107,11 @@
       cv.remove(); return;
     }
     el.classList.add('live');
-    var upright = kind === 'v', navy = kind === 'hero' || kind === 'nf';
+    var long = kind === 'long', upright = kind === 'v' || long, navy = kind === 'hero' || kind === 'nf';
     function size() {
       var dpr = Math.min(window.devicePixelRatio || 1, 2), w = el.clientWidth, h = el.clientHeight;
       if (upright) { var x = w; w = h; h = x; cv.style.width = w + 'px'; cv.style.height = h + 'px'; cv.style.transform = 'translate(-50%,-50%) rotate(' + (rtl ? -90 : 90) + 'deg)'; }
+      if (w * dpr > 4096) dpr = 4096 / w;                /* a longer drawing than this is not possible on every phone */
       cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
       state.w = cv.width; state.g = upright ? .72 : navy ? 2.05 : 1.55;
       state.a = cv.height / 2 / (state.g + (navy ? 2.32 : 2.02));
@@ -120,12 +121,13 @@
       var r = el.getBoundingClientRect(), vh = window.innerHeight;
       if (kind === 'hero') return still ? .52 : .10 + .40 * open + .56 * Math.max(0, Math.min(1, window.scrollY / (vh * .72)));
       if (kind === 'nf') return .06 + .16 * open;
+      if (long) return still ? .5 : 1 - Math.max(.03, Math.min(1.02, (vh * .58 - r.top) / r.height));   /* twisted down to the line being read */
       var goal = upright ? .47 : .5; if (still) return goal;
       return goal * Math.max(0, Math.min(1, (vh * .94 - (upright ? r.top : r.top)) / (vh * .5)));
     }
     function paint() {
       queued = false;
-      draw({ a: state.a, j: meet() * state.w / state.a, d: rtl ? 1 : -1, n: state.n, l: light, g: state.g, b: navy ? .5 : 0, y: .5, i: !navy, c: navy ? [1, 1, 1] : [.039, .184, .255] });
+      draw({ a: state.a, j: meet() * state.w / state.a, d: rtl !== long ? 1 : -1, n: state.n, l: light, g: state.g, b: navy ? .5 : 0, y: .5, i: !navy, c: navy ? [1, 1, 1] : [.039, .184, .255] });
     }
     function ask() { if (!queued) { queued = true; requestAnimationFrame(paint); } }
     size(); ask();
@@ -216,7 +218,6 @@
       tabs.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-area') === a ? 'true' : 'false'); });
       return n;
     };
-    flt.hidden = false;
     var asked = (/[?&]area=([a-z-]+)/.exec(location.search) || [])[1];
     if (asked && tabs.some(function (b) { return b.getAttribute('data-area') === asked; })) pick(asked);
     tabs.forEach(function (b) {

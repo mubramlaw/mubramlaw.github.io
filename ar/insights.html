@@ -28,8 +28,9 @@
 <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
 <link rel="preload" href="../assets/fonts/amiri-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css?v=11">
+<link rel="stylesheet" href="../assets/css/style.css?v=12">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
+<script src="../assets/js/search.js?v=12" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">الانتقال إلى المحتوى</a>
@@ -63,24 +64,32 @@
     </div>
   </div>
 </section>
-<section class="sec sec--t" aria-labelledby="refs-h">
+<div class="bar2 no-print" id="sr" data-src="../assets/search-ar.json?v=12" data-text="{&quot;count&quot;: &quot;عدد النتائج: {n}&quot;, &quot;none&quot;: &quot;لم يتم العثور على نتيجة. يمكنكم تجربة كلمة أخرى أو جزء منها، أو سؤال المكتب مباشرة.&quot;, &quot;other&quot;: &quot;en&quot;}"><div class="wrap">
+  <form class="find" id="sr-f" role="search"><label class="vh" for="sr-q">البحث في المقالات والمراجع</label><input id="sr-q" name="q" type="search" placeholder="البحث في المقالات والمراجع" autocomplete="off" enterkeyhint="search"></form>
+  <p id="sr-n" role="status"></p>
+</div></div>
+<div class="wrap sr-out" id="sr-out" role="region" aria-label="البحث في المقالات والمراجع" hidden></div>
+<section class="sec sec--t sr-rest" aria-labelledby="refs-h">
   <div class="wrap">
     <h2 class="vh" id="refs-h">مراجع عملية</h2>
     <div class="tools-2">
-      <div class="tool"><div><h3><a href="before-signing.html">قبل توقيع أي عقد</a></h3><p>قائمة بما يجب التأكد منه قبل التوقيع، يمكن تعبئتها على الهاتف أو طباعتها.</p></div><img src="../assets/img/check-ar-710.webp" srcset="../assets/img/check-ar-710.webp 710w, ../assets/img/check-ar-1421.webp 1421w" sizes="(min-width:761px) 240px, 118px" width="1421" height="956" alt="" loading="lazy" decoding="async"></div>
-      <div class="tool"><div><h3><a href="contract-glossary.html">مصطلحات العقود بالعربية والإنجليزية</a></h3><p>معنى أهم المصطلحات التي ترد في العقود التجارية وما يقابلها باللغة الأخرى.</p></div><img src="../assets/img/books-656.webp" srcset="../assets/img/books-656.webp 656w, ../assets/img/books-1312.webp 1312w" sizes="(min-width:761px) 240px, 118px" width="1312" height="889" alt="" loading="lazy" decoding="async"></div>
+      <div class="tool"><div><h3><a href="before-signing.html">قبل توقيع أي عقد</a></h3><p>قائمة بما يجب التأكد منه قبل التوقيع، يمكن تعبئتها على الهاتف أو طباعتها.</p></div><img src="../assets/img/check-ar-710.webp" srcset="../assets/img/check-ar-710.webp 710w, ../assets/img/check-ar-1421.webp 1421w" sizes="(min-width:761px) 200px, 118px" width="1421" height="956" alt="" loading="lazy" decoding="async"></div>
+      <div class="tool"><div><h3><a href="company-calendar.html">مواعيد الشركة خلال السنة</a></h3><p>مواعيد الشركة ذات المسؤولية المحدودة بتواريخها، يمكن طباعتها أو إضافتها إلى التقويم.</p></div><img src="../assets/img/alarm-476.webp" srcset="../assets/img/alarm-476.webp 476w, ../assets/img/alarm-951.webp 951w" sizes="(min-width:761px) 200px, 118px" width="951" height="814" alt="" loading="lazy" decoding="async"></div>
+      <div class="tool"><div><h3><a href="contract-glossary.html">مصطلحات العقود بالعربية والإنجليزية</a></h3><p>معنى أهم المصطلحات التي ترد في العقود التجارية وما يقابلها باللغة الأخرى.</p></div><img src="../assets/img/books-656.webp" srcset="../assets/img/books-656.webp 656w, ../assets/img/books-1312.webp 1312w" sizes="(min-width:761px) 200px, 118px" width="1312" height="889" alt="" loading="lazy" decoding="async"></div>
     </div>
   </div>
 </section>
-<section class="sec paper" aria-labelledby="arts-h">
+<section class="sec paper sr-rest" aria-labelledby="arts-h">
   <div class="wrap">
-    <div class="sec-top sec-top--f"><h2 id="arts-h">المقالات</h2><div class="flt" role="group" aria-label="عرض المقالات بحسب المجال" data-t="عدد المقالات: {n}" hidden><button type="button" data-area="" aria-pressed="true">الكل</button><button type="button" data-area="contracts" aria-pressed="false">العقود والعمل</button><button type="button" data-area="commercial-corporate-law" aria-pressed="false">الشركات</button><button type="button" data-area="commercial-agency-distribution" aria-pressed="false">الوكالة والتوزيع</button><button type="button" data-area="legal-opinions" aria-pressed="false">الآراء القانونية</button><button type="button" data-area="litigation-support" aria-pressed="false">التقاضي والتحكيم</button><button type="button" data-area="media-defamation-law" aria-pressed="false">الإعلام والنشر</button></div></div>
+    <div class="sec-top sec-top--f"><h2 id="arts-h">المقالات</h2><div class="flt" role="group" aria-label="عرض المقالات بحسب المجال" data-t="عدد المقالات: {n}"><button type="button" data-area="" aria-pressed="true">الكل</button><button type="button" data-area="contracts" aria-pressed="false">العقود والعمل</button><button type="button" data-area="commercial-corporate-law" aria-pressed="false">الشركات</button><button type="button" data-area="commercial-agency-distribution" aria-pressed="false">الوكالة والتوزيع</button><button type="button" data-area="legal-opinions" aria-pressed="false">الآراء القانونية</button><button type="button" data-area="litigation-support" aria-pressed="false">التقاضي والتحكيم</button><button type="button" data-area="media-defamation-law" aria-pressed="false">الإعلام والنشر</button></div></div>
     <p class="vh" id="flt-n" role="status"></p>
     <ul class="arts arts--2">
       <li data-area="litigation-support"><article class="read read--row"><div class="pic"><img src="../assets/img/cheque-582.webp" srcset="../assets/img/cheque-582.webp 582w, ../assets/img/cheque-1165.webp 1165w" sizes="(min-width:761px) 200px, 96px" width="1165" height="639" alt="" loading="lazy" decoding="async"></div><div><h3><a href="insights/collecting-a-debt.html">تحصيل الدين: ماذا تغير بخصوص الشيك دون رصيد وحبس المدين؟</a></h3><p class="sum">المادة 421 من قانون العقوبات والمواد 6 و7 و22 و23 من قانون التنفيذ: متى لا يجوز حبس المدين، وكيف ينفذ الشيك مباشرة، ومدد التقادم، وما يطلبه الدائن قبل منح مهلة للدفع.</p><p class="meta">التقاضي والتحكيم، 6 دقائق</p></div></article></li>
       <li data-area="contracts"><article class="read read--row"><div class="pic"><img src="../assets/img/cans-624.webp" srcset="../assets/img/cans-624.webp 624w, ../assets/img/cans-1247.webp 1247w" sizes="(min-width:761px) 200px, 96px" width="1247" height="907" alt="" loading="lazy" decoding="async"></div><div><h3><a href="insights/agreement-by-whatsapp-or-email.html">الاتفاق عبر واتساب أو البريد الإلكتروني: هل هو عقد ملزم؟</a></h3><p class="sum">متى ينعقد العقد بالرسائل وفقاً للقانون المدني وقانون المعاملات الإلكترونية، وكيف تثبت الرسائل أمام المحكمة، وأثر العقد الذي يشترط موافقة خطية.</p><p class="meta">العقود والعمل، 6 دقائق</p></div></article></li>
       <li data-area="contracts"><article class="read read--row"><div class="pic"><img src="../assets/img/stamps-582.webp" srcset="../assets/img/stamps-582.webp 582w, ../assets/img/stamps-1164.webp 1164w" sizes="(min-width:761px) 200px, 96px" width="1164" height="1025" alt="" loading="lazy" decoding="async"></div><div><h3><a href="insights/stamp-duty-on-contracts.html">رسوم الطوابع على العقود: كم تبلغ وماذا يحدث إذا لم تدفع؟</a></h3><p class="sum">قانون رسوم طوابع الواردات رقم 20 لسنة 2001: النسبة على العقود، ومن يدفعها ومتى، وغرامة التأخير، ولماذا قد لا تقبل المحكمة عقداً لم تدفع عنه الرسوم.</p><p class="meta">العقود والعمل، 5 دقائق</p></div></article></li>
+      <li data-area="commercial-corporate-law"><article class="read read--row"><div class="pic"><img src="../assets/img/dolls-576.webp" srcset="../assets/img/dolls-576.webp 576w, ../assets/img/dolls-1151.webp 1151w" sizes="(min-width:761px) 200px, 96px" width="1151" height="755" alt="" loading="lazy" decoding="async"></div><div><h3><a href="insights/beneficial-owner.html">المستفيد الحقيقي: من هو وما الذي يجب على الشركة الإفصاح عنه؟</a></h3><p class="sum">المادة 273 مكرر من قانون الشركات ونظام سجل المستفيد الحقيقي رقم 62 لسنة 2022: نسبة 20% والسيطرة، والبيانات المطلوبة، ومدة الثلاثين يوم عمل، والتأكيد السنوي، والعقوبة.</p><p class="meta">الشركات، 5 دقائق</p></div></article></li>
       <li data-area="commercial-corporate-law"><article class="read read--row"><div class="pic"><img src="../assets/img/signpost-ar-550.webp" srcset="../assets/img/signpost-ar-550.webp 550w, ../assets/img/signpost-ar-1099.webp 1099w" sizes="(min-width:761px) 200px, 96px" width="1099" height="1132" alt="" loading="lazy" decoding="async"></div><div><h3><a href="insights/foreign-company-in-jordan.html">دخول الشركة الأجنبية إلى الأردن: فرع أم شركة أم مكتب تمثيل أم وكيل؟</a></h3><p class="sum">المواد 240 إلى 249 من قانون الشركات الأردني: تسجيل الفرع ومكتب التمثيل، والفرق بينهما وبين الشركة الأردنية والوكيل، وهل تتحمل الشركة الأم ديون الفرع.</p><p class="meta">الشركات، 6 دقائق</p></div></article></li>
+      <li data-area="commercial-corporate-law"><article class="read read--row"><div class="pic"><img src="../assets/img/briefcase-582.webp" srcset="../assets/img/briefcase-582.webp 582w, ../assets/img/briefcase-1165.webp 1165w" sizes="(min-width:761px) 200px, 96px" width="1165" height="865" alt="" loading="lazy" decoding="async"></div><div><h3><a href="insights/appointing-a-legal-adviser.html">متى تكون الشركة ملزمة بتعيين مستشار قانوني؟</a></h3><p class="sum">المادة 43 من قانون نقابة المحامين النظاميين: الشركات الملزمة بتعيين وكيل أو مستشار قانوني، ومدة التعيين، ومبلغ الخمسة دنانير عن كل يوم تأخير، ومن يلتزم بدفعه.</p><p class="meta">الشركات، 4 دقائق</p></div></article></li>
       <li data-area="contracts"><article class="read read--row"><div class="pic"><img src="../assets/img/cut-584.webp" srcset="../assets/img/cut-584.webp 584w, ../assets/img/cut-1168.webp 1168w" sizes="(min-width:761px) 200px, 96px" width="1168" height="1284" alt="" loading="lazy" decoding="async"></div><div><h3><a href="insights/ending-a-contract.html">إنهاء العقد: متى يمكن لطرف واحد أن ينهيه؟</a></h3><p class="sum">المواد 241 إلى 248 من القانون المدني الأردني: الاتفاق على الإنهاء، وبند الإنهاء بموجب إشعار، والفسخ بعد الإعذار، والفسخ التلقائي، وما يترتب بعد الفسخ.</p><p class="meta">العقود والعمل، 5 دقائق</p></div></article></li>
       <li data-area="contracts"><article class="read read--row"><div class="pic"><img src="../assets/img/umbrella-685.webp" srcset="../assets/img/umbrella-685.webp 685w, ../assets/img/umbrella-1370.webp 1370w" sizes="(min-width:761px) 200px, 96px" width="1370" height="1338" alt="" loading="lazy" decoding="async"></div><div><h3><a href="insights/force-majeure.html">القوة القاهرة والظروف الطارئة: متى يعفى الطرف من تنفيذ العقد؟</a></h3><p class="sum">الفرق بين القوة القاهرة في المادة 247 من القانون المدني الأردني والظروف الطارئة في المادة 205، وأثر كل منهما على العقد، وكيف طبقتهما محكمة التمييز.</p><p class="meta">العقود والعمل، 6 دقائق</p></div></article></li>
       <li data-area="commercial-corporate-law"><article class="read read--row"><div class="pic"><img src="../assets/img/compass-624.webp" srcset="../assets/img/compass-624.webp 624w, ../assets/img/compass-1247.webp 1247w" sizes="(min-width:761px) 200px, 96px" width="1247" height="1236" alt="" loading="lazy" decoding="async"></div><div><h3><a href="insights/forming-an-llc.html">تأسيس شركة ذات مسؤولية محدودة في الأردن: ماذا يطلب القانون؟</a></h3><p class="sum">عدد الشركاء ورأس المال ومواعيد تسديده، وعقد التأسيس والنظام الأساسي، ومن يلزم الشركة بتوقيعه، ونسبة الشريك غير الأردني، والرسوم.</p><p class="meta">الشركات، 7 دقائق</p></div></article></li>
@@ -123,6 +132,7 @@
           <li><a href="legal-opinions.html">الآراء القانونية</a></li>
           <li><a href="litigation-support.html">التقاضي ومتابعة الدعاوى</a></li>
           <li><a href="media-defamation-law.html">قانون الإعلام والنشر والذم والقدح</a></li>
+          <li><a href="startups.html">للشركات الناشئة والصغيرة</a></li>
           <li><a href="foreign-companies.html">للشركات الأجنبية</a></li>
           <li><a href="technology-companies.html">لشركات التكنولوجيا</a></li>
         </ul>
@@ -134,6 +144,7 @@
           <li><a href="insights.html">مقالات ومراجع</a></li>
           <li><a href="before-signing.html">قبل توقيع أي عقد</a></li>
           <li><a href="contract-glossary.html">مصطلحات العقود بالعربية والإنجليزية</a></li>
+          <li><a href="company-calendar.html">مواعيد الشركة خلال السنة</a></li>
           <li><a href="privacy.html">إشعار الخصوصية</a></li>
           <li><a href="legal-notice.html">الإشعار القانوني</a></li>
         </ul>
@@ -156,6 +167,6 @@
   </div>
 </footer>
 <nav class="quick on-navy" aria-label="اتصال سريع"><a href="tel:+962797007999">اتصال</a><a href="https://wa.me/962797007999?text=%D8%AA%D8%AD%D9%8A%D8%A9%20%D8%B7%D9%8A%D8%A8%D8%A9%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D9%85%D9%8F%D8%A8%D8%B1%D9%8E%D9%85%20%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9." rel="noopener">واتساب</a></nav>
-<script src="../assets/js/site.js?v=11" defer></script>
+<script src="../assets/js/site.js?v=12" defer></script>
 </body>
 </html>
