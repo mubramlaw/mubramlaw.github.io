@@ -141,6 +141,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/foreign-companies.html"/>
   </url>
   <url>
+    <loc>https://mubramlaw.com/ar/law-firms-abroad.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/law-firms-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/law-firms-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/law-firms-abroad.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/law-firms-abroad.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/law-firms-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/law-firms-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/law-firms-abroad.html"/>
+  </url>
+  <url>
     <loc>https://mubramlaw.com/ar/technology-companies.html</loc>
     <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/technology-companies.html"/>
@@ -184,17 +198,59 @@
   </url>
   <url>
     <loc>https://mubramlaw.com/ar/insights/collecting-a-debt.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/collecting-a-debt.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/collecting-a-debt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/collecting-a-debt.html"/>
   </url>
   <url>
     <loc>https://mubramlaw.com/en/insights/collecting-a-debt.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/collecting-a-debt.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/collecting-a-debt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/collecting-a-debt.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/partners-agreement.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/partners-agreement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/partners-agreement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/partners-agreement.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/partners-agreement.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/partners-agreement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/partners-agreement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/partners-agreement.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/precautionary-attachment.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/precautionary-attachment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/precautionary-attachment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/precautionary-attachment.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/precautionary-attachment.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/precautionary-attachment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/precautionary-attachment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/precautionary-attachment.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/ar/insights/closing-a-company.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/closing-a-company.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/closing-a-company.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/closing-a-company.html"/>
+  </url>
+  <url>
+    <loc>https://mubramlaw.com/en/insights/closing-a-company.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/closing-a-company.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/closing-a-company.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/closing-a-company.html"/>
   </url>
   <url>
     <loc>https://mubramlaw.com/ar/insights/notarial-notice.html</loc>
@@ -394,14 +450,14 @@
   </url>
   <url>
     <loc>https://mubramlaw.com/ar/insights/enforcing-a-foreign-judgment.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/enforcing-a-foreign-judgment.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/enforcing-a-foreign-judgment.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/enforcing-a-foreign-judgment.html"/>
   </url>
   <url>
     <loc>https://mubramlaw.com/en/insights/enforcing-a-foreign-judgment.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://mubramlaw.com/ar/insights/enforcing-a-foreign-judgment.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mubramlaw.com/en/insights/enforcing-a-foreign-judgment.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mubramlaw.com/ar/insights/enforcing-a-foreign-judgment.html"/>
